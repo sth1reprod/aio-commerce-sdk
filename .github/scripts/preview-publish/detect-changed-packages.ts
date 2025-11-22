@@ -2,7 +2,7 @@
 // Arguments:
 //   - baseRef: The base branch/ref to compare against (e.g., "origin/main")
 //   - headRef: The head commit SHA
-// Output:
+// Output
 //   - Prints JSON to stdout with:
 //     - hasChanges: boolean
 //     - packages: string[] (array of package names)
